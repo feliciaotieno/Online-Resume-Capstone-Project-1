@@ -6,7 +6,7 @@ A multi-page online resume built with **HTML only**, as the first capstone proje
 
 ## Live Demo
 
-🔗 [View the site on GitHub Pages]()
+🔗 [View the site on GitHub Pages]( https://feliciaotieno.github.io/Online-Resume-Capstone-Project-1/)
 
 ## About the Project
 
